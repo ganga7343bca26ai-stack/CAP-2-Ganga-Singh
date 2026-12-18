@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf0f8;
+    padding: 30px;
+}
+
+.container {
+    background-color: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px gray;
+}
+
+h1 {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 25px;
+    border-radius: 5px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: darkblue;
+    margin: 20px 0;
+    border-bottom: 2px solid lightblue;
+    padding-bottom: 10px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.options {
+    margin-top: 12px;
+    line-height: 2;
+}
+
+.options input {
+    margin-left: 10px;
+}
+
+button {
+    width: 100%;
+    background-color: darkblue;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: green;
+}
+
+#result {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #e6f4ea;
+    border-radius: 8px;
+    line-height: 2;
+}
+
+#result h2 {
+    color: darkgreen;
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+}
